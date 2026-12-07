@@ -1,6 +1,6 @@
 # Simple Key-Value Store
 
-**Name:** _your name_ · **EUID:** _your EUID_ · **Course:** CSCE 4350 — Project 1
+**Name:** James Johnson · **EUID:** jkj0157 · **Course:** CSCE 4350 
 
 A persistent, command-line key-value database written in Python with no
 external dependencies. Every write is appended to `data.db`; on startup the
